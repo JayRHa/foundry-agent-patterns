@@ -40,6 +40,22 @@ magentic. One file per pattern, no framework ceremony, ready to adapt.
 
 ## Quickstart
 
+### One prompt for five patterns
+
+Try *Review a proposal to move the Teams deployment from a 12-device pilot to all staff. List missing evidence.* These are expected review shapes, with illustrative step counts.
+
+| Pattern | Steps | Who decides | Expected result |
+| --- | --- | --- | --- |
+| Sequential | 3 | Fixed order | Draft, critique, final review |
+| Concurrent | 2 branches + merge | Caller | Risk and readiness notes side by side |
+| Group chat | Variable | Moderator | Agreed gaps and remaining objections |
+| Handoff | 2 or more | Triage agent | A deployment specialist owns the review |
+| Magentic | Variable | Manager | A plan and an evidence checklist |
+
+No pattern should infer that the pilot succeeded from the size of the pilot alone.
+
+For a repeatable dependency set, use Python 3.12 on Linux x86-64 in a fresh virtual environment. From the repository root run `python -m pip install -r requirements.txt -c constraints-py312.txt`. The [December 2026 snapshot](constraints-py312.txt) includes transitive dependencies. It was checked with the package resolver. Cloud resources, model availability and permissions still need separate verification.
+
 ```bash
 git clone https://github.com/JayRHa/foundry-agent-patterns.git
 cd foundry-agent-patterns
